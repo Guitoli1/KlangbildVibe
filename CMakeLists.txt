@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildVibe VERSION 1.0.0)
+project(KlangbildVibe VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildVibe
     PLUGIN_CODE Kbvi
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Vibe"
+    PLUGIN_NAME "KB Vibe"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
